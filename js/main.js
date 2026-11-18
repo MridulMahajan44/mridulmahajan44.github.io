@@ -41,7 +41,7 @@
       h = document.createElement('div');
       h.id = '__nbHint';
       h.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%) rotate(-1.5deg);' +
-        'padding:0.5rem 1.1rem;background:var(--sticky-bg);color:#2a2419;' +
+        'padding:0.5rem 1.1rem;background:var(--sticky-bg);color:#2a1f33;' +
         'font-family:var(--hand);font-size:1.25rem;line-height:1;' +
         'box-shadow:1px 2px 5px #00000028;z-index:9998;opacity:0;transition:opacity 240ms ease;pointer-events:none';
       document.body.appendChild(h);
