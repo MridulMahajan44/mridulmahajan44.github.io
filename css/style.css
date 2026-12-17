@@ -391,6 +391,17 @@ section.block { padding: 0.8rem 0; }
 .rainbow span:nth-child(8)  { color: #5b55c4; }
 .rainbow span:nth-child(9)  { color: #8a4fb5; }
 .rainbow span:nth-child(10) { color: #b34a94; }
+.selected-list .topic { font-size: 1em; margin-left: 0.15rem; }
+.selected-list .topic::before { content: '['; }
+.selected-list .topic::after  { content: ']'; }
+.topic.t-post  { color: #7a3fa0; }
+.topic.t-rl    { color: #c0388a; }
+.topic.t-robo  { color: #1f7f8c; }
+.topic.t-data  { color: #b06a14; }
+:root[data-theme="dark"] .topic.t-post { color: #c9a0f0; }
+:root[data-theme="dark"] .topic.t-rl   { color: #f59ccb; }
+:root[data-theme="dark"] .topic.t-robo { color: #6fcbd6; }
+:root[data-theme="dark"] .topic.t-data { color: #f0b36a; }
 .selected-list .smeta {
   font-family: var(--hand);
   font-size: 1.2rem;
